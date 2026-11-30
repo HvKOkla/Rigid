@@ -9,3 +9,7 @@ A small 2D physics engine written from scratch in C#.
 
 ## Run
 dotnet run
+
+## License
+
+MIT — see [LICENSE](LICENSE) for details.
